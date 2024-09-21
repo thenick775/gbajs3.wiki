@@ -59,7 +59,7 @@ In this menu item you will find:
 
 ## Control Panel
 
-## Controls
+## Emulator Controls
 
 The buttons below are the classic Game Boy Advance controls:
 
@@ -76,4 +76,5 @@ From left to right, top to bottom:
 
 The O-Pad supports dragging to change directions.
 
+## Additional controls
 
