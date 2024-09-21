@@ -1,6 +1,13 @@
+## Tours
+
 This guide is meant to be a concise starting point describing where essential emulator functionality lives.
 
-Each feature listed here has an associated product tour, use the read beacons to get further information!
+Each feature listed here has an associated product tour.
+
+
+Use the read beacons shown below to get further information on each feature:
+
+<img width="296" alt="Screenshot 2024-09-20 at 7 53 25 PM" src="https://github.com/user-attachments/assets/05027dfc-1caa-4076-bffa-f66ae522030d">
 
 ## Loading Files
 
