@@ -34,7 +34,7 @@ After you load a rom file and your game has booted, the following menu items wil
 
 Here you can:
 - Save screenshots to your local file system
-- Enter full screen mode
+- Enter full screen mode on desktop
 - Download the current save file
 - Quick reload the last used rom file
 - Create and manage save states in your local file system
