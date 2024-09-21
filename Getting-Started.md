@@ -28,6 +28,18 @@ Use this menu item to load rom files that have already been uploaded to your fil
 
 ## In Game Actions
 
+After you load a rom file and your game has booted, the following menu items will become available:
+
+<img width="293" alt="Screenshot 2024-09-20 at 8 43 48 PM" src="https://github.com/user-attachments/assets/c34f08e9-ea75-48d0-a74e-d3282363fe4f">
+
+Here you can:
+- Save screenshots to your local file system
+- Enter full screen mode
+- Download the current save file
+- Quick reload the last used rom file
+- Create and manage save states
+- Create and manage cheats
+
 ## Saving the file system
 
 ## Control Panel
