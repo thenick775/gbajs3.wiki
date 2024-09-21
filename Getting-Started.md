@@ -10,6 +10,11 @@ Use these three menu items to upload files from your device:
 
 - When you load a rom file, the game will boot and you are ready to play!
 
+Use this menu item to load rom files that have already been uploaded to your file system:
+
+<img width="297" alt="Screenshot 2024-09-20 at 7 46 10 PM" src="https://github.com/user-attachments/assets/25641439-92e9-426c-9ab9-4e425214fc10">
+
+
 ## Saving the file system
 
 ## Control Panel
