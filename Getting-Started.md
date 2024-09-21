@@ -88,7 +88,7 @@ From left to right, top to bottom:
 
 The O-Pad supports dragging to change directions.
 
-## Additional controls
+## Additional Virtual controls
 
 These additional controls provide extra functionality:
 
