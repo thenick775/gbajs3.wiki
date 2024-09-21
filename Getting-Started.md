@@ -71,7 +71,7 @@ From left to right, top to bottom:
 - Change emulator volume
 - Change emulator fast forward speed
 
-## Emulator Controls
+## Virtual Controls
 
 The buttons below are the classic Game Boy Advance controls:
 
