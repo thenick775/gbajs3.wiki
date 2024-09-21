@@ -1,7 +1,17 @@
-### Loading Files
+## Loading Files
 
-### Saving the file system
+Use these three menu items to upload files from your device:
 
-### Control Panel
+<img width="296" alt="Screenshot 2024-09-20 at 7 39 41 PM" src="https://github.com/user-attachments/assets/a78bd989-e496-4c0a-8d00-8a4f9ffd88cf">
 
-### Controls
+- You can upload multiple save and cheat files at once from your device.
+
+- You can load one rom file at a time, either from your device or from a url such as this [one](https://raw.githubusercontent.com/vbaemulator/GBA-Roms/main/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%202).zip).
+
+- When you load a rom file, the game will boot and you are ready to play!
+
+## Saving the file system
+
+## Control Panel
+
+## Controls
