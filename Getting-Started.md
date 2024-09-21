@@ -90,3 +90,12 @@ The O-Pad supports dragging to change directions.
 
 ## Additional controls
 
+These additional controls provide extra functionality:
+
+<img width="295" alt="Screenshot 2024-09-21 at 11 44 41 AM" src="https://github.com/user-attachments/assets/262eba91-b30d-45df-955b-b7f386f0e5ef">
+
+From left to right, top to bottom:
+- Quick reload the last used rom file
+- Upload save to the server (for logged in users only)
+- Save state
+- Load save state
