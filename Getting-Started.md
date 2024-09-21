@@ -42,6 +42,19 @@ Here you can:
 
 ## Saving the file system
 
+As you play and save your game, create save states, add cheats, add new roms etc. you will want to save your file system to your device periodically.
+
+When your files are saved to your device, and then you close and reopen the emulator, your files will be there right where you left off!
+
+Use the menu item shown below to save your file system:
+
+<img width="293" alt="Screenshot 2024-09-21 at 12 05 55 AM" src="https://github.com/user-attachments/assets/d92cb91f-851b-4b18-8f8a-f8389d88de28">
+
+In this modal you will find:
+- A tree view of your virtual emulator file system
+- Optional settings for the file system behavior
+- A button to save your file system to your device
+
 ## Control Panel
 
 ## Controls
