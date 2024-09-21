@@ -1,3 +1,7 @@
+This guide is meant to be a concise starting point describing where essential emulator functionality lives.
+
+Each feature listed here has an associated product tour, use the read beacons to get further information!
+
 ## Loading Files
 
 Use these three menu items to upload files from your device:
