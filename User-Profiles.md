@@ -1,5 +1,3 @@
-## Summary
-
 User profiles are equivalent to user accounts, allowing users to send and receive save and rom files from the backend file server.
 
 Users must already have a login and password setup for them by the admin.
