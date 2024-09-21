@@ -45,3 +45,20 @@ Here you can:
 ## Control Panel
 
 ## Controls
+
+The buttons below are the classic Game Boy Advance controls:
+
+<img width="295" alt="Screenshot 2024-09-20 at 11 52 54 PM" src="https://github.com/user-attachments/assets/b26cbd24-b966-4bb4-a93f-f7afce07a228">
+
+From left to right, top to bottom:
+- Left shoulder button
+- Right shoulder button
+- O-pad (a fancy D-pad)
+- B button
+- A Button
+- Start
+- Select
+
+The O-Pad supports dragging to change directions.
+
+
