@@ -59,6 +59,18 @@ In this menu item you will find:
 
 ## Control Panel
 
+The control panel provides basic emulator controls, as well as some extended functionality:
+
+<img width="294" alt="Screenshot 2024-09-21 at 1 49 36 AM 1" src="https://github.com/user-attachments/assets/c6748d3a-63a2-4322-ae18-ce76a7f6ddc2">
+
+From left to right, top to bottom:
+- Pause/resume emulator
+- Quit Game
+- Move controls, control panel, and screen
+- Resize control panel and screen
+- Change emulator volume
+- Change emulator fast forward speed
+
 ## Emulator Controls
 
 The buttons below are the classic Game Boy Advance controls:
