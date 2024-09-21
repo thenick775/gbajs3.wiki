@@ -1,6 +1,6 @@
-## Tours
-
 This guide is meant to be a concise starting point describing where essential emulator functionality lives.
+
+## Tours
 
 Each feature listed here, and many more, have an associated product tour.
 
