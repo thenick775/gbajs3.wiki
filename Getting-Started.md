@@ -2,7 +2,7 @@
 
 This guide is meant to be a concise starting point describing where essential emulator functionality lives.
 
-Each feature listed here has an associated product tour.
+Each feature listed here, and many more, have an associated product tour.
 
 
 Use the read beacons shown below to get further information on each feature:
