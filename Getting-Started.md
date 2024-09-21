@@ -37,8 +37,8 @@ Here you can:
 - Enter full screen mode
 - Download the current save file
 - Quick reload the last used rom file
-- Create and manage save states
-- Create and manage cheats
+- Manage save states present in your local file system
+- Manage cheats present in your local file system
 
 ## Saving the file system
 
