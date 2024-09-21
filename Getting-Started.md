@@ -52,6 +52,8 @@ Use the menu item shown below to save your file system:
 
 In this modal you will find:
 - A tree view of your virtual emulator file system
+   - Download files from the file system using the cloud download button
+   - Delete files from the file system using the trash can button
 - Optional settings for the file system behavior
 - A button to save your file system to your device
 
