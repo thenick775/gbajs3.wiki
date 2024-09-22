@@ -8,4 +8,16 @@ Do not attempt to log into the server unless you are the server owner or an appr
 
 ## Add a gba user
 
+First, log into the admin panel as described in the [README](https://github.com/thenick775/gbajs3?tab=readme-ov-file#getting-started).
+
+To add a new gbajs3 user, go to the _gbajs3 Users_ tab, and then click the _New_ button:
+
+<img width="1150" alt="Screenshot 2024-09-22 at 12 17 32 AM" src="https://github.com/user-attachments/assets/dee14744-b555-4d0a-9455-02464d9987f1">
+
+Now, as an admin, you can fill out the details and create users:
+
+<img width="1155" alt="Screenshot 2024-09-22 at 12 22 01 AM" src="https://github.com/user-attachments/assets/e878827d-1694-4fc9-967b-b778b218bd6a">
+
+Once saved the user can log into the emulator frontend.
+
 ## Profile Menu Items
