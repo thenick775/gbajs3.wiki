@@ -4,8 +4,9 @@ This guide is meant to be a concise starting point describing where essential em
 
 Each feature listed here, and many more, have an associated product tour.
 
+Use the _About_ modal to re-trigger product tours at any time!
 
-Use the red beacons shown below to get further information on each feature:
+Click the red beacons shown below to get further information on each feature:
 
 <img width="296" alt="Screenshot 2024-09-20 at 7 53 25 PM" src="https://github.com/user-attachments/assets/05027dfc-1caa-4076-bffa-f66ae522030d">
 
