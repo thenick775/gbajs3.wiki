@@ -42,10 +42,12 @@ All menu items once opened will contain a tour, click on the red beacons for in 
       - whether the entire file system is saved on in-game saves
       - Enabled/disable notifications when saving the file system on in-game saves
 6. Profile: Actions that can be taken after the user logs into their account
-   - a. derp
-   - b. derp
-   - c. derp
-   - d. derp
+   - k. Login to the server
+   - l. Logout of the server
+   - m. Load save files from the server
+   - n. Load rom files from the server
+   - o. Send the current save file to the server, overwriting the previous save file of the same name if one exists
+   - p. See the current rom file to the sever, overwriting the previous rom file of the same name if one exists
 7. Legal
    - Legal agreement, copyright, license, and disclaimers
 8. Contact
