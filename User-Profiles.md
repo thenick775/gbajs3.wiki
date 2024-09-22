@@ -21,3 +21,15 @@ Now, as an admin, you can fill out the details and create users:
 Once saved the user can log into the emulator frontend.
 
 ## Profile Menu Items
+
+The following menu items give the user access to server based features that require an account:
+
+<img width="294" alt="Screenshot 2024-09-22 at 12 28 57 AM" src="https://github.com/user-attachments/assets/d9dd27a2-6481-4ddc-9af6-f1a31226e147">
+
+Here the user can:
+- Login using their account credentials
+- Logout of their account
+- Load save files from the server
+- Load rom files from then server
+- Send the current save file to the server, overwriting the previous save file of the same name if one exists
+- See the current rom file to the sever, overwriting the previous rom file of the same name if one exists
