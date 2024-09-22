@@ -22,7 +22,7 @@ Once saved the user can log into the emulator frontend.
 
 ## Profile Menu Items
 
-The following menu items give the user access to server based features that require an account:
+The following menu items will become available when a user logs into their account:
 
 <img width="294" alt="Screenshot 2024-09-22 at 12 28 57 AM" src="https://github.com/user-attachments/assets/d9dd27a2-6481-4ddc-9af6-f1a31226e147">
 
