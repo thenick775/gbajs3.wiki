@@ -11,10 +11,18 @@ All menu items once opened will contain a tour, click on the red beacons for in 
 1. About
    - A quick description on what the emulator is and how to get started
    - Use the _TAKE A TOUR_ button to re-trigger all product tours
-2. Pre Game Actions
-   - Actions that can be taken before starting a game
-3. In Game Actions
-   - Actions that can be taken after starting a game
+2. Pre Game Actions: Actions that can be taken before starting a game
+   - a. Upload save files to the emulator virtual file system
+   - b. Upload cheat files to the emulator virtual file system
+   - c. Upload rom files to the emulator virtual file system
+   - d. Load local roms already saved to the virtual file system
+3. In Game Actions: Actions that can be taken after starting a game
+   - e. Take a screenshot of the emulator's screen, and save it to your local file system
+   - f. Enter full screen mode on desktop
+   - g. Download the current save file
+   - h. Quick reload the last used rom file
+   - i. Create and manage save states in your local file system
+   - j. Manage in game cheats saved to your local file system
 4. Controls
    - Virtual Controls
       - Modify which virtual controls are enabled
@@ -32,10 +40,10 @@ All menu items once opened will contain a tour, click on the red beacons for in 
       - whether the entire file system is saved on in-game saves
       - Enabled/disable notifications when saving the file system on in-game saves
 6. Profile: Actions that can be taken after the user logs into their account
-   - a. Upload save files to the emulator virtual file system
-   - b. Upload cheat files to the emulator virtual file system
-   - c. Upload rom files to the emulator virtual file system
-   - d. Load local roms already saved to the virtual file system
+   - a. derp
+   - b. derp
+   - c. derp
+   - d. derp
 7. Legal
    - Legal agreement, copyright, license, and disclaimers
 8. Contact
