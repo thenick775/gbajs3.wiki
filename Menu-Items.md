@@ -7,6 +7,8 @@ All menu items once opened will contain a tour, click on the red beacons for in 
 <img width="294" alt="Screenshot 2024-09-22 at 2 04 45 PM" src="https://github.com/user-attachments/assets/d214dfe8-5760-4dca-988f-b4a60293675b">
 <img width="295" alt="Screenshot 2024-09-22 at 2 21 22 PM" src="https://github.com/user-attachments/assets/64eadb12-d391-4410-85ae-04ebd9ceaf20">
 <img width="294" alt="Screenshot 2024-09-22 at 2 36 46 PM" src="https://github.com/user-attachments/assets/06cb26b7-f711-48d7-a144-e460e63e9b36">
+<img width="294" alt="Screenshot 2024-09-22 at 2 44 04 PM" src="https://github.com/user-attachments/assets/19aca246-ca8b-41c5-a1fe-3463798166c6">
+
 
 1. About
    - A quick description on what the emulator is and how to get started
