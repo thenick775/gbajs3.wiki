@@ -2,3 +2,36 @@ All menu items once opened will contain a tour, click on the red beacons for in 
 
 ## Menu Item Descriptions
 
+### Top Level Menu Items
+
+<img width="294" alt="Screenshot 2024-09-22 at 2 04 45 PM" src="https://github.com/user-attachments/assets/d214dfe8-5760-4dca-988f-b4a60293675b">
+
+1. About
+   - A quick description on what the emulator is and how to get started
+   - Use the _TAKE A TOUR_ button to re-trigger all product tours
+2. Pre Game Actions
+   - Actions that can be taken before starting a game
+3. In Game Actions
+   - Actions that can be taken after starting a game
+4. Controls
+   - Virtual Controls
+      - Modify which virtual controls are enabled
+      - Enable/disable toast notifications for virtual controls
+      - Reset all virtual control positions
+   - Profiles
+      - Add, remove, and rename savable virtual control profiles
+   - Key Bindings
+      - reassign desktop key bindings
+5. File System
+   - View file system tree
+      - Download files
+      - Delete files
+   - Set file system options
+      - whether the entire file system is saved on in-game saves
+      - Enabled/disable notifications when saving the file system on in-game saves
+6. Profile
+   - Actions that can be taken after the user logs into their account
+7. Legal
+   - Legal agreement, copyright, license, and disclaimers
+8. Contact
+   - A link to this GitHub where you are welcome to open issues, discussions, contribute, or star the repo!
