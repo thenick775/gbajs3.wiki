@@ -5,6 +5,8 @@ All menu items once opened will contain a tour, click on the red beacons for in 
 ### Top Level Menu Items
 
 <img width="294" alt="Screenshot 2024-09-22 at 2 04 45 PM" src="https://github.com/user-attachments/assets/d214dfe8-5760-4dca-988f-b4a60293675b">
+<img width="295" alt="Screenshot 2024-09-22 at 2 21 22 PM" src="https://github.com/user-attachments/assets/64eadb12-d391-4410-85ae-04ebd9ceaf20">
+<img width="294" alt="Screenshot 2024-09-22 at 2 36 46 PM" src="https://github.com/user-attachments/assets/06cb26b7-f711-48d7-a144-e460e63e9b36">
 
 1. About
    - A quick description on what the emulator is and how to get started
@@ -29,9 +31,13 @@ All menu items once opened will contain a tour, click on the red beacons for in 
    - Set file system options
       - whether the entire file system is saved on in-game saves
       - Enabled/disable notifications when saving the file system on in-game saves
-6. Profile
-   - Actions that can be taken after the user logs into their account
+6. Profile: Actions that can be taken after the user logs into their account
+   - a. Upload save files to the emulator virtual file system
+   - b. Upload cheat files to the emulator virtual file system
+   - c. Upload rom files to the emulator virtual file system
+   - d. Load local roms already saved to the virtual file system
 7. Legal
    - Legal agreement, copyright, license, and disclaimers
 8. Contact
    - A link to this GitHub where you are welcome to open issues, discussions, contribute, or star the repo!
+
