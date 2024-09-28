@@ -17,7 +17,7 @@ Future work is being done to deploy on kubernetes platforms such as k3s.
 - Clone this repo to your deployment server
    - ensure port `80`/`443` are exposed to the internet
    - You may shortcut the build steps if you build and store/pull images from a registry, bundled support for this is still in the works
-- Run the`./bin/boostrap.sh;` script and follow the interactive prompts, saying `n` to `Do you want to generate certificates at <CERT_DIR>`
+- Run the`./bin/boostrap.sh;` script and follow the interactive prompts, say `n` to `Do you want to generate certificates at <CERT_DIR>`
 - Modify the generated `.env` file to suit your local environment, services, local file mounts, and url locations
    - you can add and remove services from the `COMPOSE_FILE` env variable in the case that you are connecting to external services that are already running
 - SSL is currently required
