@@ -12,17 +12,30 @@ Supported deployment methods at this time out of the box are:
 
 Future work is being done to deploy on kubernetes platforms such as k3s.
 
-### Building with Docker
+### Setup
 
 - Clone this repo to your deployment server
    - ensure port `80`/`443` are exposed to the internet
-   - You may shortcut the build steps if you build and store/pull images from a registry, bundled support for this is still in the works
+
+### Run with Docker Swarm
+
+The swarm installation is designed to work with a docker registry, preferring a private registry through [ghcr](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry) out of the box.
+
+- Run the`./bin/boostrap.sh;` script and follow the interactive prompts, say `n` to `Do you want to generate certificates at <CERT_DIR>`
+- Modify the generated `.env.swarm` file to suit your local environment, services, local file mounts, and url locations
+- Once your env variables are set to your liking, you can build the images and run the services using:
+   - `docker stack deploy --with-registry-auth -c docker-compose.yaml -c ./auth/docker-compose.yaml -c ./admin/docker-compose.yaml -c ./postgres/docker-compose.yaml -c ./gbajs3/docker-compose.yaml -c ./shepherd/docker-compose.yaml gbajs3`
+   - you can add and remove services from the stack command above in the case that you are connecting to external services that are already running
+
+### Build and run with Docker Compose
+
+- You may shortcut the build steps if you build and push/pull images from a registry
 - Run the`./bin/boostrap.sh;` script and follow the interactive prompts, say `n` to `Do you want to generate certificates at <CERT_DIR>`
 - Modify the generated `.env` file to suit your local environment, services, local file mounts, and url locations
    - you can add and remove services from the `COMPOSE_FILE` env variable in the case that you are connecting to external services that are already running
 - SSL is currently required
    - I recommend using `LetsEncrypt` with `certbot` to generate certificates
    - Set the `CERT_LOC`/`KEY_LOC` env variables to the certificate paths
-- Once your env variables are set to your liking, you can build the images and run the services using one of the following methods:
+- Once your env variables are set to your liking, you can build the images and run the services using:
    - `docker compose up --build`
    - `docker stack deploy --with-registry-auth -c docker-compose.yaml -c ./auth/docker-compose.yaml -c ./admin/docker-compose.yaml -c ./postgres/docker-compose.yaml -c ./gbajs3/docker-compose.yaml -c ./shepherd/docker-compose.yaml gbajs3` 
