@@ -4,7 +4,7 @@
 
 ## In depth hosting guide
 
-To build the app ready for production, the process is similar to the quick setup, but with some slight modifications.
+To build and deploy the app ready for production use, the process is similar to the quick setup, but with some slight modifications.
 
 Supported deployment methods at this time out of the box are:
 - docker compose
