@@ -23,4 +23,6 @@ Future work is being done to deploy on kubernetes platforms such as k3s.
 - SSL is currently required
    - I recommend using `LetsEncrypt` with `certbot` to generate certificates
    - Set the `CERT_LOC`/`KEY_LOC` env variables to the certificate paths
-- Once your env variables are set to your liking, you can build the images and run the services using `docker compose up --build`
+- Once your env variables are set to your liking, you can build the images and run the services using one of the following methods:
+   - `docker compose up --build`
+   - `docker stack deploy --with-registry-auth -c docker-compose.yaml -c ./auth/docker-compose.yaml -c ./admin/docker-compose.yaml -c ./postgres/docker-compose.yaml -c ./gbajs3/docker-compose.yaml -c ./shepherd/docker-compose.yaml gbajs3` 
