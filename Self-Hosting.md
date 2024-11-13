@@ -16,7 +16,7 @@ Future work is being done to deploy on kubernetes platforms such as k3s.
 
 - Clone this repo to your deployment server
    - ensure port `80`/`443` are exposed to the internet
-   - get certificates through your preferred mechanism, letsencrypt is a great starting place
+   - get valid ssl certificates through your preferred mechanism, letsencrypt+certbot is a great starting place
 
 ### Run with Docker Swarm
 
