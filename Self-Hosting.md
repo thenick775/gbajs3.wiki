@@ -40,5 +40,4 @@ The swarm installation is designed to work with a docker registry, preferring a 
    - I recommend using `LetsEncrypt` with `certbot` to generate certificates
    - Set the `CERT_LOC`/`KEY_LOC` env variables to the certificate paths
 - Once your env variables are set to your liking, you can build the images and run the services using:
-   - `docker compose up --build`
-   - `docker stack deploy --with-registry-auth -c docker-compose.yaml -c ./auth/docker-compose.yaml -c ./admin/docker-compose.yaml -c ./postgres/docker-compose.yaml -c ./gbajs3/docker-compose.yaml -c ./shepherd/docker-compose.yaml gbajs3` 
+   - `docker compose up --build` 
