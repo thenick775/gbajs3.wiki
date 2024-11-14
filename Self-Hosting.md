@@ -26,7 +26,7 @@ The swarm installation is designed to work with a docker registry, preferring a 
 - Modify the generated `.env.swarm` file to suit your local environment, services, local file mounts, and url locations
 - Once your env variables are set to your liking, you can pull images from your registry and run the services using:
    - `source ./.env.swarm`
-   - `docker stack deploy --with-registry-auth -c docker-compose.yaml -c ./auth/docker-compose.yaml -c ./admin/docker-compose.yaml -c ./postgres/docker-compose.yaml -c ./gbajs3/docker-compose.yaml -c ./shepherd/docker-compose.yaml gbajs3`
+   - `docker stack deploy --with-registry-auth -c docker-compose.swarm.yaml -c ./auth/docker-compose.yaml -c ./admin/docker-compose.yaml -c ./postgres/docker-compose.yaml -c ./gbajs3/docker-compose.yaml -c ./shepherd/docker-compose.yaml gbajs3`
    - you can add and remove services from the stack command above in the case that you are connecting to external services that are already running
    - once complete, `shepherd` will attempt to auto deploy images when a new version of the `latest` tag is pushed to the registry specified in the `.env.swarm` file
 
