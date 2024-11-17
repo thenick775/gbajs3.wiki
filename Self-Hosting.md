@@ -16,7 +16,9 @@ Future work is being done to deploy on kubernetes platforms such as k3s.
 
 - Clone this repo to your deployment server
    - ensure port `80`/`443` are exposed to the internet
-   - get valid ssl certificates through your preferred mechanism, letsencrypt+certbot is a great starting place
+- SSL is currently required
+   - I recommend using `LetsEncrypt` with `certbot` to generate certificates
+   - Don't forget to set the `CERT_LOC`/`KEY_LOC` env variables to the certificate paths in the respective env file
 
 ### Run with Docker Swarm
 
@@ -37,8 +39,5 @@ The swarm installation is designed to work with a docker registry, preferring a 
 - Run the`./bin/boostrap.sh;` script and follow the interactive prompts, say `n` to `Do you want to generate certificates at <CERT_DIR>`
 - Modify the generated `.env` file to suit your local environment, services, local file mounts, and url locations
    - you can add and remove services from the `COMPOSE_FILE` env variable in the case that you are connecting to external services that are already running
-- SSL is currently required
-   - I recommend using `LetsEncrypt` with `certbot` to generate certificates
-   - Set the `CERT_LOC`/`KEY_LOC` env variables to the certificate paths
 - Once your env variables are set to your liking, you can build the images and run the services using:
    - `docker compose up --build` 
