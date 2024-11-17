@@ -7,8 +7,8 @@
 To build and deploy the app ready for production use, the process is similar to the quick setup, but with some slight modifications.
 
 Supported deployment methods at this time out of the box are:
-- docker compose
 - docker swarm
+- docker compose
 
 Future work is being done to deploy on kubernetes platforms such as k3s.
 
