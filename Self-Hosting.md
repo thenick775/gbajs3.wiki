@@ -18,7 +18,7 @@ Future work is being done to deploy on kubernetes platforms such as k3s.
    - ensure port `80`/`443` are exposed to the internet
 - SSL is currently required
    - I recommend using `LetsEncrypt` with `certbot` to generate certificates
-   - Don't forget to set the `CERT_LOC`/`KEY_LOC` env variables to the certificate paths in the respective env file
+   - Don't forget to set the `CERT_LOC`/`KEY_LOC` env variables to the certificate paths in the respective env file(s)
 
 ### Run with Docker Swarm
 
