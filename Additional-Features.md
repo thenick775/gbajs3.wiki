@@ -2,7 +2,7 @@
 
 - You may share/recieve public rom files using the `romURL` query string parameter
 
-- For example, adding `?romURL=https://raw.githubusercontent.com/vbaemulator/GBA-Roms/main/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%202).zip` to the end of your URL will load the publicly accessible `Pokemon Ruby`
+- For example, adding `?romURL=https://raw.githubusercontent.com/vbaemulator/GBA-Roms/main/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%202).zip` to the end of your URL will load the publicly accessible `Pokemon Ruby` rom file
 
 Legal Disclaimer
 
