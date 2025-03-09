@@ -78,7 +78,7 @@ The control panel provides basic emulator controls, as well as some extended fun
 From left to right, top to bottom:
 - Pause/resume emulator
 - Quit Game
-- Move controls, control panel, and screen
+- Move controls, control panel, menu button, and screen
 - Resize control panel and screen
 - Rewind Game
 - Change emulator volume
@@ -86,9 +86,9 @@ From left to right, top to bottom:
 
 ## Virtual Controls
 
-The buttons below are the classic Game Boy Advance controls:
+The buttons highlighted below are the classic Game Boy Advance controls:
 
-<img width="295" alt="Screenshot 2024-09-20 at 11 52 54 PM" src="https://github.com/user-attachments/assets/b26cbd24-b966-4bb4-a93f-f7afce07a228">
+<img width="296" alt="Virtual controls (classic GBA)" src="https://github.com/user-attachments/assets/15ee53e5-8ade-4927-a5e7-b865f7130ca1">
 
 From left to right, top to bottom:
 - Left shoulder button
@@ -96,8 +96,8 @@ From left to right, top to bottom:
 - O-pad (a fancy D-pad)
 - B button
 - A Button
-- Start
 - Select
+- Start
 
 The O-Pad supports dragging to change directions.
 
@@ -105,7 +105,8 @@ The O-Pad supports dragging to change directions.
 
 These additional controls provide extra functionality:
 
-<img width="295" alt="Screenshot 2024-09-21 at 11 44 41 AM" src="https://github.com/user-attachments/assets/262eba91-b30d-45df-955b-b7f386f0e5ef">
+<img width="296" alt="Additional virtual controls" src="https://github.com/user-attachments/assets/f79fc52b-d542-4900-b592-6b798b9e6c12">
+
 
 From left to right, top to bottom:
 - Quick reload the last used rom file
