@@ -8,13 +8,15 @@ Use the _About_ modal to re-trigger product tours at any time!
 
 Click the red beacons shown below to get further information on each feature:
 
-<img width="296" alt="Screenshot 2024-09-20 at 7 53 25 PM" src="https://github.com/user-attachments/assets/05027dfc-1caa-4076-bffa-f66ae522030d">
+<img width="296" alt="Tour indicator" src="https://github.com/user-attachments/assets/81119527-8e41-4540-abc7-52f804f8ca24">
+
 
 ## Loading Files
 
 Use these three menu items to upload files from your device:
 
-<img width="296" alt="Screenshot 2024-09-20 at 7 39 41 PM" src="https://github.com/user-attachments/assets/a78bd989-e496-4c0a-8d00-8a4f9ffd88cf">
+<img width="296" alt="Loading files" src="https://github.com/user-attachments/assets/e44147ec-bbac-469f-887c-bbb9567fd3a3">
+
 
 - You can upload multiple save and cheat files at once from your device.
 
@@ -24,14 +26,15 @@ Use these three menu items to upload files from your device:
 
 Use this menu item to load rom files that have already been uploaded to your file system:
 
-<img width="297" alt="Screenshot 2024-09-20 at 7 46 10 PM" src="https://github.com/user-attachments/assets/25641439-92e9-426c-9ab9-4e425214fc10">
+<img width="296" alt="Load local rom" src="https://github.com/user-attachments/assets/9cebebff-8d84-48c3-95a4-53d95d1800a8">
 
 
 ## In Game Actions
 
 After you load a rom file and your game has booted, the following menu items will become available:
 
-<img width="293" alt="Screenshot 2024-09-20 at 8 43 48 PM" src="https://github.com/user-attachments/assets/c34f08e9-ea75-48d0-a74e-d3282363fe4f">
+<img width="296" alt="In game actions" src="https://github.com/user-attachments/assets/41e416ae-0a6d-424d-b6cb-7bf80fe92154">
+
 
 Here you can:
 - Save screenshots to your local file system
@@ -56,7 +59,8 @@ This feature removes the need to download and re-upload files manually 😎
 
 Use the menu item shown below to save your file system:
 
-<img width="293" alt="Screenshot 2024-09-21 at 12 05 55 AM" src="https://github.com/user-attachments/assets/d92cb91f-851b-4b18-8f8a-f8389d88de28">
+<img width="296" alt="File system" src="https://github.com/user-attachments/assets/1738c8d6-d1a3-4811-a88c-a858e1429b52">
+
 
 In this menu item you will find:
 - A tree view of your virtual emulator file system
@@ -69,13 +73,14 @@ In this menu item you will find:
 
 The control panel provides basic emulator controls, as well as some extended functionality:
 
-<img width="294" alt="Screenshot 2024-09-21 at 1 49 36 AM 1" src="https://github.com/user-attachments/assets/c6748d3a-63a2-4322-ae18-ce76a7f6ddc2">
+<img width="296" alt="Control panel" src="https://github.com/user-attachments/assets/e9401374-5c57-49f5-bbed-23421c84b33c">
 
 From left to right, top to bottom:
 - Pause/resume emulator
 - Quit Game
 - Move controls, control panel, and screen
 - Resize control panel and screen
+- Rewind Game
 - Change emulator volume
 - Change emulator fast forward speed
 
