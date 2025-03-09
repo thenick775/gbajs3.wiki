@@ -15,14 +15,13 @@ Click the red beacons shown below to get further information on each feature:
 
 Use these three menu items to upload files from your device:
 
-<img width="296" alt="Loading files" src="https://github.com/user-attachments/assets/e44147ec-bbac-469f-887c-bbb9567fd3a3">
+<img width="296" alt="Loading files" src="https://github.com/user-attachments/assets/d5d08665-726a-405d-9f5b-a0a28dfa4513">
 
+- You can upload multiple save, cheat, patch, and rom files at once from your device.
+   - save, cheat, and patch files must be named the same as your rom file
+   - rom files can be loaded from urls (one at a time), such as this [one](https://raw.githubusercontent.com/vbaemulator/GBA-Roms/main/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%202).zip)
 
-- You can upload multiple save and cheat files at once from your device.
-
-- You can load one rom file at a time, either from your device or from a url such as this [one](https://raw.githubusercontent.com/vbaemulator/GBA-Roms/main/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%202).zip).
-
-- When you load a rom file, the game will boot and you are ready to play!
+- When you load a rom file, the selected game will boot and you are ready to play!
 
 Use this menu item to load rom files that have already been uploaded to your file system:
 
