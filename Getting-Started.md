@@ -50,9 +50,9 @@ Here you can:
 As you play and save your game, create save states, add cheats, add new roms etc. you will want to periodically save the files in your virtual file system to your device.
 
 All files are stored in IndexedDB (browser storage), which will save if:
-- you explicitly save the file system
+- you explicitly save the file system using the button shown below
 - you save in game (automatic if the file system setting is enabled, ON by default)
-- save all files when you perform a file system action (automatic if the file system setting is enabled, ON by default)
+- you create/edit/delete a file (automatic if the file system setting is enabled, ON by default)
 
 When your files are saved to your device, and you close and reopen the emulator, your files will be there right where you left off!
 
