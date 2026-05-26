@@ -1,25 +1,29 @@
 This guide is meant to be a concise starting point describing where essential emulator functionality lives.
 
-## Tours
+## Opening the Menu
 
-Each feature listed here, and many more, have an associated product tour.
+<img width="392" height="844" alt="Screenshot 2026-05-25 at 10 25 34 PM" src="https://github.com/user-attachments/assets/85f76c3b-913c-4273-86e6-b69a51efa23c" />
 
-Use the _About_ modal to re-trigger product tours at any time!
+<img width="388" height="847" alt="Screenshot 2026-05-25 at 10 25 43 PM" src="https://github.com/user-attachments/assets/e914dd5c-8c89-461e-8db6-3a8ed927d3bb" />
 
-Click the red beacons shown below to get further information on each feature:
-
-<img width="296" alt="Tour indicator" src="https://github.com/user-attachments/assets/81119527-8e41-4540-abc7-52f804f8ca24">
-
+Use the menu button here or where you position it to open the side menu. If open, click the X icon or the blurred area to close.
 
 ## Loading Files
 
-Use these three menu items to upload files from your device:
+Use this menu item to upload files from your device:
 
-<img width="296" alt="Loading files" src="https://github.com/user-attachments/assets/d5d08665-726a-405d-9f5b-a0a28dfa4513">
+<img width="394" height="846" alt="Screenshot 2026-05-25 at 10 17 06 PM" src="https://github.com/user-attachments/assets/973304e5-8c32-4c46-8faa-ae16c64e06d5" />
 
-- You can upload multiple save, cheat, patch, and rom files at once from your device.
+<img width="391" height="842" alt="Screenshot 2026-05-25 at 10 30 18 PM" src="https://github.com/user-attachments/assets/b706d918-0fe0-446b-a3cd-ee39ecb2e580" />
+
+- You can upload multiple save, save state, cheat, patch, and rom files at once from your device.
    - save, cheat, and patch files must be named the same as your rom file
-   - rom files can be loaded from urls (one at a time), such as this [one](https://raw.githubusercontent.com/vbaemulator/GBA-Roms/main/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%202).zip)
+   - zipped rom files are also accepted by the core
+
+
+- Files can be loaded from urls as well, such as this [rom file](https://raw.githubusercontent.com/vbaemulator/GBA-Roms/main/Pokemon%20-%20Ruby%20Version%20(USA%2C%20Europe)%20(Rev%202).zip)
+
+<img width="390" height="844" alt="Screenshot 2026-05-25 at 10 32 45 PM" src="https://github.com/user-attachments/assets/3785a484-05d3-45c6-9882-dba2c7aa684c" />
 
 - When you load a rom file, the selected game will boot and you are ready to play!
 
