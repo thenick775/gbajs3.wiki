@@ -60,8 +60,9 @@ This feature removes the need to download and re-upload files manually 😎
 
 Use the menu item shown below to save your file system:
 
-<img width="296" alt="File system" src="https://github.com/user-attachments/assets/1738c8d6-d1a3-4811-a88c-a858e1429b52">
+<img width="388" height="844" alt="Screenshot 2026-05-25 at 11 16 35 PM" src="https://github.com/user-attachments/assets/13004eb6-5119-45b3-a462-1973fb5e5e31" />
 
+<img width="389" height="845" alt="Screenshot 2026-05-25 at 11 16 26 PM" src="https://github.com/user-attachments/assets/7c3ed6c4-f5b4-4061-a091-ed1fd46de471" />
 
 In this menu item you will find:
 - A tree view of your virtual emulator file system
