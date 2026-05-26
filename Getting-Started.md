@@ -75,7 +75,7 @@ In this menu item you will find:
 
 The control panel provides basic emulator controls, as well as some extended functionality:
 
-<img width="296" alt="Control panel" src="https://github.com/user-attachments/assets/e9401374-5c57-49f5-bbed-23421c84b33c">
+<img width="389" height="840" alt="Screenshot 2026-05-25 at 11 27 57 PM" src="https://github.com/user-attachments/assets/fa31299e-c0ba-491d-adce-5ec9b6bdc5ee" />
 
 From left to right, top to bottom:
 - Pause/resume emulator
