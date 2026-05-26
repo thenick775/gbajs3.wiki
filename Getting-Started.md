@@ -29,15 +29,13 @@ Use this menu item to upload files from your device:
 
 Use this menu item to load rom files that have already been uploaded to your file system:
 
-<img width="296" alt="Load local rom" src="https://github.com/user-attachments/assets/9cebebff-8d84-48c3-95a4-53d95d1800a8">
-
+<img width="390" height="844" alt="Screenshot 2026-05-25 at 11 12 42 PM" src="https://github.com/user-attachments/assets/d7398435-6347-4134-94f8-761a455d4b97" />
 
 ## In Game Actions
 
 After you load a rom file and your game has booted, the following menu items will become available:
 
-<img width="296" alt="In game actions" src="https://github.com/user-attachments/assets/41e416ae-0a6d-424d-b6cb-7bf80fe92154">
-
+<img width="390" height="843" alt="Screenshot 2026-05-25 at 11 13 56 PM" src="https://github.com/user-attachments/assets/66c48008-fbee-4fd0-a57d-f881e742de88" />
 
 Here you can:
 - Save screenshots to your local file system
